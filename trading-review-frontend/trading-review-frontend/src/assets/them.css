@@ -1,0 +1,43 @@
+:root {
+    --app-bg: #f6f8fb;
+    --app-card-bg: #ffffff;
+    --app-text: #1f2937;
+    --app-subtext: #6b7280;
+    --app-primary: #3b82f6;
+    --app-success: #10b981;
+    --app-warning: #f59e0b;
+    --app-danger: #ef4444;
+    --app-radius: 12px;
+    --app-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    --gap: 24px;
+}
+
+html.dark {
+    --app-bg: #0f172a;
+    --app-card-bg: #111827;
+    --app-text: #e5e7eb;
+    --app-subtext: #9ca3af;
+    --app-shadow: 0 6px 20px rgba(0,0,0,0.35);
+}
+
+body {
+    background: var(--app-bg);
+    color: var(--app-text);
+}
+.app-card {
+    background: var(--app-card-bg);
+    border-radius: var(--app-radius);
+    box-shadow: var(--app-shadow);
+}
+.kpi {
+    display:grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: var(--gap);
+    margin-bottom: var(--gap);
+}
+.kpi-item{
+    padding:16px 18px;
+}
+.kpi-title{font-size:12px;color:var(--app-subtext);margin-bottom:6px}
+.kpi-value{font-size:24px;font-weight:700}
+.page-section{margin-top:var(--gap)}

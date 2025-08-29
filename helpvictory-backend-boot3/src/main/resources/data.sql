@@ -1,0 +1,1 @@
+INSERT INTO hello(message, created_at) VALUES('Hello Boot3', CURRENT_TIMESTAMP());
